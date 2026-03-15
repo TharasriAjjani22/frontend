@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <h1 style="text-align: center;background-color: aquamarine;">WELCOME TO JAVASCRIPT</h1>
+    <script>
+        //this is your javascript first class
+        console.log("HELLO FROM MREC !!")
+        alert("WELCOME TO JS WORLD!!!")
+        var a=10;
+        alert(a);
+        var a=5;
+        alert(a);
+        
+
+        let str="bhavya";
+        console.log(typeof str);
+        let b=25;
+        console.log(typeof b);
+        let c;
+        console.log(typeof c);
+        let d=null; 
+        console.log(typeof d);
+        let e=1234556788943476553657635456355763676457867675639756n;
+        console.log(typeof e);
+        let f=Symbol("id");
+        console.log(typeof f);
+        let g=true;
+        console.log(typeof g);
+        let i={
+            name:"Tulasi",
+            age:22
+        }
+        console.log(i);
+        document.write(i.name);
+        
+        i.group="mba";
+        console.log(i);
+        delete i.age;
+        console.log(i);
+        i.group="btec";
+        console.log(i);
+        let k=["apple","banana","carrot"]
+        console.log(k);
+        k.push("strawbeery");
+        console.log(k);
+        k.unshift("blueberry")
+        console.log(k);
+        k[2]="cranberry";
+        console.log(k);
+        k.pop();
+        console.log(k);
+        k.shift();
+        console.log(k);
+        
+        k.splice(1,0,"Orange");
+        console.log(k);
+        k.splice(1,1,"guava");
+        console.log(k);
+                k.splice(2,3,"neem");
+        console.log(k);
+        //slice
+        let slice=k.slice(0,3);
+        console.log(slice);
+        let p=["a","b","c","d","e"];
+        let z=p.slice(0,4);
+        console.log(z);
+        //index finding
+        console.log(p.indexOf("c"));
+                console.log(p.indexOf("f"));
+                //element exists or not
+                        console.log(p.includes("c"));
+                                console.log(p.includes("f"));
+        //function
+        function myfun(){
+            console.log("Hello Guys");
+
+        }
+        myfun();
+        myfun();
+        function thara(name){
+            console.log("hey "+ name);
+                
+            
+        }
+        thara("Tulasi");
+        thara("bowwu");
+        thara("anju");
+        function fun(a,b){
+            console.log(a+b);
+        }
+fun(3,4);
+fun(1,2);
+fun(4,5);
+function Bhavya(a,b){
+            console.log(a+b);
+            console.log(a-b);
+            console.log(a*b);
+            console.log(a/b);
+         }
+         Bhavya(6,3);
+         function anju(){
+            return "xyz"
+         }
+         let names=anju();
+         console.log(names);
+         //Anonomous function with assigning variable
+         const greet1=function(name){
+            return "hello"+name;
+            console.log("fjfk"+name);
+         };
+         ("jjk");
+         (function(name){
+            console.log("hello"+name);
+
+         })
+         ("Thara");
+        const pq=function(){
+            console.log("Myself Thara");
+        }
+        pq();
+    
+        (function(){
+            console.log("hello");
+
+         })
+         ();
+
+         //arrow function
+         const greet=(name)=>"Hello,"+name;
+          console.log(greet("thara"));
+         //arrow with arguments
+         const add=(a,b)=>{
+            return(a+b);
+         }
+         console.log(add(3,7));
+         //without arguments
+         const add1=()=>{
+            return "mine"
+
+
+         }
+         console.log(add1());
+        //call back function
+         function my(val){
+            console.log(val(),'hey');
+         }
+         function callback(){
+            console.log("Iam the call back");
+            return "called"
+         }
+         my(callback)
+                  //call back function
+         function my1(val){
+            console.log(val(),'hey');
+         }
+           my1(function callback(){
+            console.log("Iam the call back");
+            return "called"
+         })
+         //sum of two numbers
+         function hi(a,b,value){
+            
+            value(a+b);
+            
+         }
+         function callback1(result){
+            console.log(result);
+            
+    
+         }
+         hi( 5,1,callback1);
+         //Date function
+         let today=new Date();
+         //for getting year
+         
+         /*console.log("year:",x.getFullYear());
+         //for getting of month
+         console.log("Month:",x.getMonth()+1);
+         //for getting of date
+         console.log("Date:",x.getDate());
+         //for getting of hours
+         console.log("Hours:",x.getHours());
+         //minutes
+         console.log("Minutes:",x.getMinutes());
+        // for getting of seconds
+        console.log("seconds:"+x.getSeconds());
+        //Milliseconds
+        console.log("Milliseconds:"+x.getMilliseconds());
+        //
+        console.log("Time:"+x.getTime());*/
+        year=today.getFullYear();
+          month=today.getMonth()+1;
+         date=today.getDate();
+        console.log(`${date}/${month}/${year}`);
+        //Time
+        hours=today.getHours();
+        minutes=today.getMinutes();
+        seconds=today.getSeconds();
+        console.log(`${hours}:${minutes}:${seconds}`);
+        //regular expression
+        let text="Hello world";
+        let pattern=/Hello/;
+        console.log(pattern.test(text));
+        
+        let text1=3456;
+        let pattern1=/\d{3}/;
+        console.log(pattern1.test(text1));
+        //any one char
+        let st="the is hat";
+        let pt=/h.t/;
+        console.log(pt.test(st));
+        //any word character
+        let st1="#$%^*s";
+        let pt1=/\w/;
+        console.log(pt1.test(st1));
+        //space charecter checking
+        let st2="the is hat";
+        let pt2=/\s/;
+        console.log(pt2.test(st2));
+        //start of string
+        let st3="the is hat";
+        let pt3=/^Hi/;
+        console.log(pt3.test(st3));
+        //end of string
+        let st4="the is hat";
+        let pt4=/hat$/;
+        console.log(pt4.test(st4));
+        //[]-match any one char inside
+        let st5="the is hat";
+        let pt5=/[aeiou]/;
+        console.log(pt5.test(st5));
+        //[^]-not these char
+        let st6="a";
+        let pt6=/[^aeiou]/;
+        console.log(pt6.test(st6));
+        //one or more chars
+        let st7="the isssss hat";
+        let pt7=/a+/;
+        console.log(pt7.test(st7));
+        //*-zer0 or more
+        let st8="0";
+        let pt8=/to*/;
+        console.log(pt8.test(st8));
+        
+        //{n}-Exactly n times
+        //{n,m}-between n and m times
+        let st10="20005";
+        let pt10=/\d{2,4}/;
+        console.log(pt10.test(st10));
+        //|-or
+        let st11="the is cat";
+        let pt11=/cat|dog/;
+        console.log(pt11.test(st11));
+        //()-grouping
+        let st12="abababa";
+        let pt12=/(ab)+/;
+        console.log(pt12.test(st12));
+        
+
+
+
+         
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+               
+
+    </script>
+</body>
+</html>
+    
+</head>
+
+<body>
+    
+    
+</body>
+</html>

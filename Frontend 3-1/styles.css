@@ -1,0 +1,100 @@
+body{
+    background-image:url("https://tse2.mm.bing.net/th/id/OIP.Mdk4w3dvSDgqj3Pi5glPVgHaEK?pid=Api&P=0&h=180");
+    background-repeat:"no repeat";
+    background-size:cover;
+    
+    
+ }
+ h1{
+    color:red;
+    text-align:start;
+    font-size:50px;
+    font-weight:bold;
+ }
+ .container{
+    margin:400px;
+
+    text-align:center;
+    background-color: rgba(0, 1, 1, 0.473);;
+    padding:30px;
+    width:400px;
+    height:600px;
+    top:-390px;
+    position: relative;
+    border: 1px solid;
+    box-shadow: inset;
+
+    
+ }
+ .footer{
+
+  background-color:rgba(1, 1, 1, 0.904);
+  position: absolute;
+  width: 1259px;
+  height: 350px;
+  top:750px;
+  left:-410px;
+}
+
+
+#toll{
+  color:gray;
+  position: absolute;
+  top: 20px;
+  left:200px;
+  font-size: 20px;
+}
+#pop{
+  position: absolute;
+  color: gray;
+  top:115px;
+  left:200px;
+  font-size: medium;
+}
+#push{
+  position: absolute;
+  color: gray;
+  top:155px;
+  left:200px;
+  font-size: medium;
+}
+#peek{
+  position: absolute;
+  color: gray;
+  top:115px;
+  left:450px;
+  font-size: medium;
+}
+#nill{
+  position: absolute;
+  color: gray;
+  top:155px;
+  left:450px;
+  font-size: medium;
+}
+#nap{
+  position: absolute;
+  color: gray;
+  top:115px;
+  left:750px;
+  font-size: medium;
+}
+#pot{
+  position: absolute;
+  color: gray;
+  top:115px;
+  left:1050px;
+  font-size: medium;
+}
+#lang2{
+  position: absolute;
+  color: white;
+  top:215px;
+  left:200px;
+  font-size: medium;
+  width:125px;
+  height:35px;
+  border:2px solid white;
+  background-color: black;
+  border-radius: 4px;
+}

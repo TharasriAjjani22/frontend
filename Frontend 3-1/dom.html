@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="title">HEY LISTENER</h1>
+    <p class="note">Hello</p>
+    <p class="note">hii</p>
+    <h2>Byee</h2>
+    <li>first</li>
+    <li>second</li>
+  <script>
+    let head=document.getElementById("title");//retrive using id
+    let head1=document.getElementsByClassName("note");//retrive using class
+    let head2=document.getElementsByTagName("h2");//retrive using tagname
+    let head3=document.querySelector(".note");//first element retrievel
+    let head4=document.querySelectorAll("li");//select all elments
+    //manipulation of elements by using dom
+    document.getElementById("title").innerText="HEY IDIOT"//update the text without using html
+    document.getElementById("title").innerHTML="<b>Helllllooo</b>"//get or set content of html
+    let para=document.createElement("p");//create elemnt
+    para.innerText="New Paragraph";//add description 
+    document.body.appendChild(para);//add the para element to body or head based on declaration
+    //string methods-length-returns no. of char
+    let str="THARASRI";
+    console.log(str.length);
+    console.log("hey".toUpperCase());
+    console.log("HEY".toLowerCase());
+    //includes(substring)-checks if a string contains another substring
+    console.log("hey guys".includes("guys"));
+    console.log(str.startsWith("TH"));
+    console.log(str.endsWith("RIm"));
+    console.log(str.indexOf("A"));
+    console.log(str.lastIndexOf("A"));
+    console.log("Thara".slice(-4,-1));
+    console.log("Tharasri".substring(2,5));
+    console.log("javascript".substr(4,6));//start index and no.of chars
+    //replace-replace first match of string
+    console.log(("I love me me").replace("me","you"));
+    //replaceall-replace all matches
+    console.log(("I love me me").replaceAll("me","you"));
+    //TRIM-REMOVES SPACE
+    let name="  ASHOK  ";
+    console.log(name.trim());
+        console.log(name.trimEnd());
+    console.log(name.trimStart());
+    //split-splits a string into an array
+    let text="apple;kiwi;cherry";
+    console.log(text.split(";"));
+    //charcodeAt-return unicode(ascii)
+    console.log("A".charCodeAt(0));
+    //concat()
+    let str1="hello";
+    let str2="babe";
+    console.log(str1.concat("",str2));
+    //repeat(n)
+    console.log("hehe".repeat(6));
+    //MAP
+    const mymap=new Map();
+          mymap.set("name","thara");//set method is used to set the key and values
+          mymap.set(2,"number");
+          console.log(mymap.get("name"));//get method is used to retrieve values 
+          console.log(mymap.get(2));
+          console.log(mymap.has("name"))//check whether value is exist or not.return boolean value
+          console.log(mymap.delete("name"));//delete the key
+          console.log(mymap.get("name"));
+          for(let [key,value]of mymap){ //for retriving all elements from the map
+            console.log(key+" "+value);
+          }
+          //set
+          const myset=new Set();
+          myset.add("apple");
+          myset.add("banana");
+          myset.add("apple");
+          console.log(myset);
+          console.log(myset.has("banana"));
+          console.log(myset.delete("banana"));
+
+  </script>  
+</body>
+</html>

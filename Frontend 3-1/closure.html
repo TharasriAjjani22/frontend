@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function counter(){
+            let count=0;
+            return function(){
+                count++;
+                console.log("count:"+count);
+            }
+        }
+        const mycount=counter();
+        mycount();
+        mycount();
+        mycount();
+        //example 2
+        function outer(){
+            let name="prasanna";//this variable mlives in outer
+
+        
+        function inner(){
+            console.log("hello"+name);//this uses outer variable
+        }
+           return inner;
+
+        }
+        const thara=outer();
+        
+        thara();
+        //without template literals
+        let name="THARA";
+        console.log( "hello"+name);
+        //without  template literals multiline string 
+        let name1="Thara\nDasha\n vana";
+        console.log(name1);
+        //with template literals
+        let name2=`Thara
+dasha
+vana`;
+        console.log(`${name2}`);
+        let name3=`THARa`;
+        console.log("hello",`${name3}`);
+        let a=4;
+        let b=3;
+        console.log("The sum is:",`${a+b}`);
+        //destructuring-way to unpack values from objects
+        let student={
+            name5:"Thara",
+            age:20,
+            course:"Javascript"
+        }
+        let {name5,age}=student;
+        console.log(name5);
+        console.log(age);
+        //Example
+        let student1={
+            name6:"Thara",
+            age1:20,
+            course:"Javascript",
+            group1:"CSE",
+            section:"D",
+            rollno:"23J41A05T1",
+            gender:"Female",
+            blood:"0+",
+            cgpa:9,
+            fatherName:"Ashok",
+            motherName:"kavi",
+            DOB:2006,
+
+
+        };
+        let {name6,group1,section}=student1;
+        console.log(name5);
+        console.log(group1);
+        console.log(section);
+        
+        //changing keys
+        let{name6:fullname,age:studentage}=student1;
+        console.log(fullname);
+        console.log(studentage);
+        
+//Assign value at runtime
+        let t=prompt("enter a value");
+        console.log(t);
+        //assigning value to the key at runtime of object
+        let a1={};
+        a1.name=prompt("enter name");
+        a1.age=prompt("enter age");
+        console.log(a1);
+        //assigning values to the array at runtime
+        
+
+            </script>
+
+    
+</body>
+</html>

@@ -1,0 +1,35 @@
+body{
+    background-image: url("https://tse2.mm.bing.net/th/id/OIP.Mdk4w3dvSDgqj3Pi5glPVgHaEK?pid=Api&P=0&h=180");
+    background-attachment: fixed;
+    text-align: end;
+    
+    
+    position:relative;
+   
+    background-repeat:no-repeat;
+    background-size: cover;
+
+}
+button{
+    background: rgb(252, 5, 5);
+    text-align: right;
+    Padding:10px;
+
+}
+.email{
+    text-align: center;
+    padding:80px;
+}
+.movies{
+    display:flex;
+    flex-direction: row;
+    padding: 20px;
+    margin-left:1px;
+    top:-120px;
+    position: relative;
+    
+}
+.n1,.n2,.n3,.n4.n5,.n6{
+    margin:5px;
+
+}
